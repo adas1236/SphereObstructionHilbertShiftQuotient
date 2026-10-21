@@ -1,6 +1,6 @@
-import SphereObstructionHilbertShiftQuotient.SphereQuotient
-import SphereObstructionHilbertShiftQuotient.FlatTori
-import SphereObstructionHilbertShiftQuotient.Summation
+import SphereObstructionHilbertShiftQuotient.Support.SphereQuotient
+import SphereObstructionHilbertShiftQuotient.Support.FlatTori
+import SphereObstructionHilbertShiftQuotient.Support.Summation
 
 set_option linter.style.header false
 open scoped ENNReal
@@ -12,7 +12,7 @@ This file connects the flat torus metric to higher-rank sphere quotients through
 Gaussian lattice representatives.
 -/
 
-namespace SphereObstructionHilbertShiftQuotient
+namespace SphereObstructionHilbertShiftQuotient.Support
 
 noncomputable section
 
@@ -2334,4 +2334,4 @@ theorem flatTorusFiniteSubsetEmbedsInHigherRankSphereQuotient
 
 end
 
-end SphereObstructionHilbertShiftQuotient
+end SphereObstructionHilbertShiftQuotient.Support

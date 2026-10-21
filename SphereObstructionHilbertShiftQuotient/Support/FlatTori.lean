@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform
-import SphereObstructionHilbertShiftQuotient.Distortion
+import SphereObstructionHilbertShiftQuotient.Support.Distortion
 
 set_option linter.style.header false
 
@@ -10,7 +10,7 @@ This file names the flat tori with unit lattice, their metric, and the
 Khot--Naor lower-bound input used in the main obstruction.
 -/
 
-namespace SphereObstructionHilbertShiftQuotient
+namespace SphereObstructionHilbertShiftQuotient.Support
 
 open MeasureTheory
 
@@ -8448,4 +8448,4 @@ theorem flatTorusUnitLatticeIsometry (n : Nat) (A : LatticeBasis n) :
 
 end
 
-end SphereObstructionHilbertShiftQuotient
+end SphereObstructionHilbertShiftQuotient.Support

@@ -1,7 +1,7 @@
 \section{Flat tori inside higher-rank sphere quotients}
 
 \begin{definition}[Gaussian lattice vectors]\label{def:gaussian-lattice-vectors}
-\lean{SphereObstructionHilbertShiftQuotient.gaussianLatticeVector}\leanok
+\lean{SphereObstructionHilbertShiftQuotient.Support.gaussianLatticeVector}\leanok
 \uses{def:flat-torus-metric, def:higher-rank-sphere-quotient}
 Let $A\in GL_n(\R)$, and choose the $L^2(\R^n)$-normalized Gaussian
 \[
@@ -20,7 +20,7 @@ $u\mapsto[x_{R,u}]$ descends to $T_A$.
 
 \begin{lemma}[Gaussian correlation asymptotic]
 \label{lem:gaussian-correlation-asymptotic}
-\lean{SphereObstructionHilbertShiftQuotient.gaussianCorrelationAsymptotic}\leanok
+\lean{SphereObstructionHilbertShiftQuotient.Support.gaussianCorrelationAsymptotic}\leanok
 \uses{def:gaussian-lattice-vectors, lem:summation}
 With the notation of \Cref{def:gaussian-lattice-vectors},
 \begin{equation}\label{eq:gaussian-correlation}
@@ -49,7 +49,7 @@ $y_{R,w}$ gives the stated estimate.
 \end{proof}
 
 \begin{lemma}\label{lem:tori-in-sigma-n}
-\lean{SphereObstructionHilbertShiftQuotient.flatTorusFiniteSubsetEmbedsInHigherRankSphereQuotient}\leanok
+\lean{SphereObstructionHilbertShiftQuotient.Support.flatTorusFiniteSubsetEmbedsInHigherRankSphereQuotient}\leanok
 \uses{def:flat-torus-metric, def:higher-rank-sphere-quotient, lem:sphere-correlation, lem:gaussian-correlation-asymptotic}
 Let $A\in GL_n(\R)$.  For every finite set $E\subset T_A$ and every $\eps>0$,
 there are points $p_u\in\Sigma_n$, $u\in E$, and a scale $\lambda>0$ such that

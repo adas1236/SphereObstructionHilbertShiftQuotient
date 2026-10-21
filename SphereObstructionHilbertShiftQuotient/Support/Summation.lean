@@ -1,4 +1,4 @@
-import SphereObstructionHilbertShiftQuotient.Basic
+import SphereObstructionHilbertShiftQuotient.Support.Basic
 
 set_option linter.style.header false
 
@@ -11,7 +11,7 @@ This file records the uniform lattice-summation estimate used to analyze the
 Gaussian construction.
 -/
 
-namespace SphereObstructionHilbertShiftQuotient
+namespace SphereObstructionHilbertShiftQuotient.Support
 
 noncomputable section
 
@@ -1353,4 +1353,4 @@ theorem uniformSummationEstimate
 
 end
 
-end SphereObstructionHilbertShiftQuotient
+end SphereObstructionHilbertShiftQuotient.Support

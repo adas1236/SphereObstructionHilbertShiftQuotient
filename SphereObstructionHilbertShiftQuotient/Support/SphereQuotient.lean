@@ -1,4 +1,4 @@
-import SphereObstructionHilbertShiftQuotient.Basic
+import SphereObstructionHilbertShiftQuotient.Support.Basic
 
 set_option linter.style.header false
 open scoped lp ENNReal
@@ -10,7 +10,7 @@ The declarations here name the one-dimensional shift quotient, the higher-rank
 translation quotients, and the metric facts used by downstream files.
 -/
 
-namespace SphereObstructionHilbertShiftQuotient
+namespace SphereObstructionHilbertShiftQuotient.Support
 
 noncomputable section
 
@@ -933,4 +933,4 @@ theorem higherRankCorrelationFormula (n : Nat) (f g : higherRankHilbertSphere n)
 
 end
 
-end SphereObstructionHilbertShiftQuotient
+end SphereObstructionHilbertShiftQuotient.Support

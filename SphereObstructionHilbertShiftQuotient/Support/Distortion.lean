@@ -1,16 +1,15 @@
-import SphereObstructionHilbertShiftQuotient.Basic
+import SphereObstructionHilbertShiftQuotient.Support.Basic
 
 set_option linter.style.header false
 
 /-!
-Hilbert distortion API.
+Hilbert distortion and its determination by finite subsets.
 
-This file records the project-level interface for Euclidean distortion and its
-finite-subset determination.  The bodies are intentionally left as stubs for the
-first formalization pass.
+These definitions and lemmas serve the proof library. The public definition of
+Hilbert distortion is also stated in `SphereObstructionHilbertShiftQuotient.lean`.
 -/
 
-namespace SphereObstructionHilbertShiftQuotient
+namespace SphereObstructionHilbertShiftQuotient.Support
 
 universe u v w
 
@@ -764,4 +763,4 @@ theorem finiteDetermination (X : Type*) [PseudoMetricSpace X] :
 
 end
 
-end SphereObstructionHilbertShiftQuotient
+end SphereObstructionHilbertShiftQuotient.Support

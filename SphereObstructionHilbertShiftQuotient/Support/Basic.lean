@@ -3,13 +3,10 @@ import Mathlib
 set_option linter.style.header false
 
 /-!
-Basic shared setup for the `SphereObstructionHilbertShiftQuotient` formalization.
-
-This file intentionally stays lightweight: it provides common notation and small
-project-local predicates used to state the first-pass declaration stubs.
+Shared notation and finite-metric embedding predicates for the proof library.
 -/
 
-namespace SphereObstructionHilbertShiftQuotient
+namespace SphereObstructionHilbertShiftQuotient.Support
 
 /-- The mathlib model for finite-dimensional real Euclidean space. -/
 abbrev RealEuclideanSpace (n : Nat) := _root_.EuclideanSpace Real (Fin n)
@@ -53,4 +50,4 @@ def FiniteMetricApproximation
         scale * dist x.1 y.1 <= dist (f x).1 (f y).1 /\
           dist (f x).1 (f y).1 <= K * scale * dist x.1 y.1
 
-end SphereObstructionHilbertShiftQuotient
+end SphereObstructionHilbertShiftQuotient.Support

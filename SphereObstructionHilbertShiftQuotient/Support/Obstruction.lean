@@ -1,19 +1,20 @@
-import SphereObstructionHilbertShiftQuotient.Distortion
-import SphereObstructionHilbertShiftQuotient.SphereQuotient
-import SphereObstructionHilbertShiftQuotient.FlatTori
-import SphereObstructionHilbertShiftQuotient.Gaussian
-import SphereObstructionHilbertShiftQuotient.Coding
+import SphereObstructionHilbertShiftQuotient.Support.Distortion
+import SphereObstructionHilbertShiftQuotient.Support.SphereQuotient
+import SphereObstructionHilbertShiftQuotient.Support.FlatTori
+import SphereObstructionHilbertShiftQuotient.Support.Gaussian
+import SphereObstructionHilbertShiftQuotient.Support.Coding
 
 set_option linter.style.header false
 
 /-!
-Final assembly of the shift-sphere obstruction.
+Library proofs of the shift-sphere obstruction.
 
-This file is kept small: it names the main infinite-distortion theorem and its
-finite-profile corollary.
+This file assembles the infinite-distortion proofs and the finite-profile
+corollary. The public definitions and main theorem statements are in
+`SphereObstructionHilbertShiftQuotient.lean`.
 -/
 
-namespace SphereObstructionHilbertShiftQuotient
+namespace SphereObstructionHilbertShiftQuotient.Support
 
 universe u v w
 
@@ -358,4 +359,4 @@ theorem shiftSphereQuotientFiniteDistortionProfileUnbounded :
 
 end
 
-end SphereObstructionHilbertShiftQuotient
+end SphereObstructionHilbertShiftQuotient.Support

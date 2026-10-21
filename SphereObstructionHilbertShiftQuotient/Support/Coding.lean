@@ -1,5 +1,5 @@
 import Mathlib.Data.Fintype.EquivFin
-import SphereObstructionHilbertShiftQuotient.SphereQuotient
+import SphereObstructionHilbertShiftQuotient.Support.SphereQuotient
 
 set_option linter.style.header false
 open scoped ENNReal
@@ -11,7 +11,7 @@ This file contains the finite-support coding interface used to pass from
 higher-rank quotients to the bilateral-shift quotient.
 -/
 
-namespace SphereObstructionHilbertShiftQuotient
+namespace SphereObstructionHilbertShiftQuotient.Support
 
 noncomputable section
 
@@ -1516,4 +1516,4 @@ theorem higherRankFiniteSubsetEmbedsInShiftQuotient
 
 end
 
-end SphereObstructionHilbertShiftQuotient
+end SphereObstructionHilbertShiftQuotient.Support

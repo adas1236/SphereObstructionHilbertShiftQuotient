@@ -6,11 +6,42 @@ Let $H = \ell_2(\mathbb{Z})$, let $S(H)$ be the corresponding unit sphere and le
 
 The proof follows the blueprint in `blueprint/`: finite pieces of hard flat tori are embedded, after rescaling and controlled error, into higher-rank sphere quotients and then coded into the one-dimensional shift quotient.
 
+The entry point is [`SphereObstructionHilbertShiftQuotient.lean`](SphereObstructionHilbertShiftQuotient.lean).
+It gives all the definitions needed to read the main theorem: the real Hilbert
+space `shiftHilbertSpace = ℓ²(ℤ; ℝ)`, its unit sphere, the bilateral shift action,
+the orbit quotient, the chordal quotient metric, and `hilbertDistortion`.
+The main statement is:
+
+```lean
+theorem shiftSphereQuotientChordalHilbertDistortion_eq_top :
+    (letI : PseudoMetricSpace shiftSphereQuotient := shiftChordalMetric;
+      hilbertDistortion shiftSphereQuotient = ⊤)
+```
+
+The same file also states `shiftSphereQuotientInfiniteHilbertDistortion` for
+both metrics and `shiftSphereQuotientFiniteDistortionProfileUnbounded` for
+finite subsets. As in [KaltonPeck](https://github.com/adas1236/KaltonPeck/blob/main/KaltonPeck.lean),
+the public definitions and theorems live in the root file, while their proofs
+use a separate `Support` library.
+
 ## Repository layout
 
-- `SphereObstructionHilbertShiftQuotient/` contains the Lean source files.
-- `SphereObstructionHilbertShiftQuotient/Main.lean` assembles the main theorem
-  and the finite distortion profile corollary.
+- `SphereObstructionHilbertShiftQuotient.lean` contains the public definitions
+  and main theorem statements in the `SphereObstructionHilbertShiftQuotient` namespace.
+- `SphereObstructionHilbertShiftQuotient/Support/` contains the proof library
+  in the `SphereObstructionHilbertShiftQuotient.Support` namespace:
+
+  | File | Contents |
+  | --- | --- |
+  | `Basic.lean` | Shared notation and finite-metric embedding predicates. |
+  | `Distortion.lean` | Hilbert distortion and finite-subset determination. |
+  | `SphereQuotient.lean` | Shift and higher-rank quotients, metrics, and correlation formulas. |
+  | `FlatTori.lean` | Flat tori and the Khot–Naor distortion lower bound. |
+  | `Summation.lean` | Uniform summation estimates. |
+  | `Gaussian.lean` | Gaussian embeddings of finite torus subsets into higher-rank quotients. |
+  | `Coding.lean` | Mixed-radix coding into the bilateral shift quotient. |
+  | `Obstruction.lean` | Assembly of the infinite-distortion proofs and finite-profile corollary. |
+
 - `blueprint/` contains the informal blueprint for the formalization.
 - `home_page/` contains the GitHub Pages wrapper used for generated
   documentation.
@@ -35,7 +66,7 @@ If the cache is unavailable, `lake build` will build the needed dependencies loc
 
 ```bash
 lake build
-lake env lean SphereObstructionHilbertShiftQuotient/Main.lean
+lake env lean SphereObstructionHilbertShiftQuotient.lean
 ```
 
 The project depends on mathlib, `doc-gen4`, and `checkdecls`, as recorded in `lakefile.toml` and `lake-manifest.json`.
